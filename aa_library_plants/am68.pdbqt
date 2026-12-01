@@ -1,0 +1,33 @@
+REMARK  Name = am68_min.pdb
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_2  and  C_7
+REMARK    4  A    between atoms: C_3  and  C_4
+REMARK    5  A    between atoms: C_7  and  O_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  CA  UNL A   1       0.463   0.527  -0.775  0.00  0.00    +0.426 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  CB  UNL A   1      -0.065   0.086   0.590  0.00  0.00    -0.190 C 
+ATOM      3  CG3 UNL A   1       0.750   0.601   1.761  0.00  0.00    +0.095 C 
+ATOM      4  CG1 UNL A   1      -1.558  -0.085   0.853  0.00  0.00    +0.000 C 
+ATOM      5  CG2 UNL A   1      -0.696  -1.299   0.738  0.00  0.00    +0.000 C 
+ENDBRANCH   1   2
+BRANCH   1   6
+ATOM      6  N   UNL A   1       1.471  -0.480  -1.236  0.00  0.00    -0.990 NA
+ATOM      7  H   UNL A   1       2.269  -0.418  -0.597  0.00  0.00    +0.360 HD
+ATOM      8  H   UNL A   1       1.089  -1.413  -1.059  0.00  0.00    +0.360 HD
+ENDBRANCH   1   6
+BRANCH   1   9
+ATOM      9  C   UNL A   1      -0.563   0.749  -1.908  0.00  0.00    +0.659 C 
+ATOM     10  O   UNL A   1      -1.574   1.428  -1.844  0.00  0.00    -0.570 OA
+BRANCH   9  11
+ATOM     11  OXT UNL A   1      -0.161   0.134  -3.056  0.00  0.00    -0.650 OA
+ATOM     12  HXT UNL A   1       0.710  -0.286  -2.839  0.00  0.00    +0.500 HD
+ENDBRANCH   9  11
+ENDBRANCH   1   9
+TORSDOF 4

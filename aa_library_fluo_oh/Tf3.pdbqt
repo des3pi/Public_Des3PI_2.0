@@ -1,0 +1,38 @@
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  O_1 
+REMARK    2  A    between atoms: C_2  and  C_3 
+REMARK    3  A    between atoms: C_3  and  N_4 
+REMARK    4  A    between atoms: C_3  and  C_6 
+REMARK    5  A    between atoms: C_6  and  O_7 
+REMARK    6  A    between atoms: C_6  and  C_8 
+ROOT
+HETATM    1  CA  ***     1       0.091   0.517  -0.093  1.00  0.00     0.351 C 
+ENDROOT
+BRANCH   1   2
+HETATM    2  C   ***     1      -1.147   1.303  -0.606  1.00  0.00     0.176 C 
+HETATM    3  O   ***     1      -1.691   1.107  -1.666  1.00  0.00    -0.648 OA
+BRANCH   2   4
+HETATM    4  OXT ***     1      -1.266   2.535  -0.096  1.00  0.00    -0.775 OA
+HETATM    5  HXT ***     1      -1.956   2.854  -0.704  1.00  0.00     0.167 HD
+ENDBRANCH   2   4
+ENDBRANCH   1   2
+BRANCH   1   6
+HETATM    6  N   ***     1       0.448   0.831   1.332  1.00  0.00     0.096 N 
+HETATM    7  H1  ***     1       1.426   0.596   1.512  1.00  0.00     0.314 HD
+HETATM    8  H2  ***     1       0.364   1.846   1.466  1.00  0.00     0.314 HD
+ENDBRANCH   1   6
+BRANCH   1   9
+HETATM    9  CB  ***     1      -0.124  -1.012  -0.277  1.00  0.00     0.269 C 
+BRANCH   9  10
+HETATM   10  OB  ***     1      -1.188  -1.416   0.616  1.00  0.00    -0.384 OA
+HETATM   11  HB  ***     1      -0.949  -1.034   1.492  1.00  0.00     0.210 HD
+ENDBRANCH   9  10
+BRANCH   9  12
+HETATM   12  CG  ***     1       1.195  -1.828  -0.049  1.00  0.00     0.415 C 
+HETATM   13  FG1 ***     1       1.465  -2.010   1.272  1.00  0.00    -0.168 F 
+HETATM   14  FG2 ***     1       2.262  -1.204  -0.591  1.00  0.00    -0.168 F 
+HETATM   15  FG3 ***     1       1.099  -3.043  -0.622  1.00  0.00    -0.168 F 
+ENDBRANCH   9  12
+ENDBRANCH   1   9
+TORSDOF 6

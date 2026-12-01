@@ -1,0 +1,39 @@
+REMARK  Name = am34_min.pdb
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_2  and  C_8
+REMARK    4  A    between atoms: C_3  and  N_4
+REMARK    5  A    between atoms: C_8  and  O_10
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  CA  UNL A   1       7.920   1.347   0.582  0.00  0.00    +0.331 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  N   UNL A   1       6.621   2.093   0.585  0.00  0.00    -0.990 NA
+ATOM      3  H   UNL A   1       5.884   1.432   0.314  0.00  0.00    +0.360 HD
+ATOM      4  H   UNL A   1       6.399   2.330   1.559  0.00  0.00    +0.360 HD
+ENDBRANCH   1   2
+BRANCH   1   5
+ATOM      5  C   UNL A   1       9.068   2.362   0.612  0.00  0.00    +0.659 C 
+ATOM      6  O   UNL A   1      10.238   2.081   0.820  0.00  0.00    -0.570 OA
+BRANCH   5   7
+ATOM      7  OXT UNL A   1       8.629   3.622   0.366  0.00  0.00    -0.650 OA
+ATOM      8  HXT UNL A   1       7.653   3.552   0.226  0.00  0.00    +0.500 HD
+ENDBRANCH   5   7
+ENDBRANCH   1   5
+BRANCH   1   9
+ATOM      9  CB  UNL A   1       8.091   0.445  -0.653  0.00  0.00    +0.300 C 
+BRANCH   9  10
+ATOM     10  NG  UNL A   1       7.994  -0.970  -0.320  0.00  0.00    -0.730 N 
+ATOM     11  CD  UNL A   1       7.968  -1.892  -1.327  0.00  0.00    +0.690 C 
+ATOM     12  NE  UNL A   1       8.059  -3.166  -0.877  0.00  0.00    -0.800 N 
+ATOM     13  OE  UNL A   1       7.839  -1.637  -2.515  0.00  0.00    -0.570 OA
+ATOM     14  HG  UNL A   1       8.478  -1.279   0.510  0.00  0.00    +0.370 HD
+ATOM     15  HE1 UNL A   1       8.150  -3.864  -1.604  0.00  0.00    +0.370 HD
+ATOM     16  HE2 UNL A   1       8.504  -3.375   0.002  0.00  0.00    +0.370 HD
+ENDBRANCH   9  10
+ENDBRANCH   1   9
+TORSDOF 5

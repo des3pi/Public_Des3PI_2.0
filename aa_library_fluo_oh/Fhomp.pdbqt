@@ -1,0 +1,50 @@
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  O_1 
+REMARK    2  A    between atoms: C_2  and  C_3 
+REMARK    3  A    between atoms: C_3  and  C_6 
+REMARK    4  A    between atoms: C_3  and  N_4 
+REMARK    5  A    between atoms: C_6  and  C_7 
+REMARK    6  A    between atoms: C_9  and  O_14 
+REMARK    7  A    between atoms: C_10  and  O_15 
+REMARK    8  A    between atoms: C_12  and  O_13 
+ROOT
+HETATM    1  CG  ***     1      -1.767  -0.821  -1.345  1.00  0.00    -0.020 A 
+HETATM    2  CD1 ***     1      -1.156  -1.602  -0.339  1.00  0.00     0.049 A 
+HETATM    3  CE1 ***     1      -1.869  -2.639   0.284  1.00  0.00     0.099 A 
+HETATM    4  CZ  ***     1      -3.192  -2.919  -0.100  1.00  0.00     0.101 A 
+HETATM    5  CE2 ***     1      -3.805  -2.157  -1.103  1.00  0.00     0.076 A 
+HETATM    6  CD2 ***     1      -3.098  -1.114  -1.719  1.00  0.00     0.074 A 
+ENDROOT
+BRANCH   1   7
+HETATM    7  CB  ***     1      -0.961   0.292  -2.021  1.00  0.00     0.089 C 
+BRANCH   7   8
+HETATM    8  CA  ***     1      -0.914   1.626  -1.231  1.00  0.00     0.319 C 
+BRANCH   8   9
+HETATM    9  C   ***     1      -2.331   2.173  -0.910  1.00  0.00     0.175 C 
+HETATM   10  O   ***     1      -3.305   2.055  -1.628  1.00  0.00    -0.648 OA
+BRANCH   9  11
+HETATM   11  OXT ***     1      -2.371   3.160  -0.012  1.00  0.00    -0.775 OA
+HETATM   12  HXT ***     1      -3.310   3.388  -0.112  1.00  0.00     0.167 HD
+ENDBRANCH   9  11
+ENDBRANCH   8   9
+BRANCH   8  13
+HETATM   13  N   ***     1      -0.030   1.497  -0.041  1.00  0.00     0.093 N 
+HETATM   14  H1  ***     1       0.947   1.426  -0.321  1.00  0.00     0.314 HD
+HETATM   15  H2  ***     1      -0.124   2.342   0.528  1.00  0.00     0.314 HD
+ENDBRANCH   8  13
+ENDBRANCH   7   8
+ENDBRANCH   1   7
+BRANCH   6  16
+HETATM   16  OD2 ***     1      -3.754  -0.366  -2.648  1.00  0.00    -0.360 OA
+HETATM   17  HD2 ***     1      -3.635   0.587  -2.387  1.00  0.00     0.217 HD
+ENDBRANCH   6  16
+BRANCH   3  18
+HETATM   18  OE1 ***     1      -1.298  -3.380   1.271  1.00  0.00    -0.358 OA
+HETATM   19  HE1 ***     1      -2.018  -3.984   1.545  1.00  0.00     0.217 HD
+ENDBRANCH   3  18
+BRANCH   4  20
+HETATM   20  OZ  ***     1      -3.887  -3.926   0.508  1.00  0.00    -0.358 OA
+HETATM   21  HZ  ***     1      -4.755  -3.981   0.070  1.00  0.00     0.217 HD
+ENDBRANCH   4  20
+TORSDOF 8
